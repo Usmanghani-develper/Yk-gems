@@ -1,0 +1,6 @@
+{
+  "name": "YKGEMS",
+  "description": "YKGEMS — Ultra-luxury natural gemstones, rare precious stones, and bespoke fine jewellery house.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
