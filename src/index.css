@@ -853,14 +853,15 @@ body.mob .yk-loose-hero {
 
 .yk-headline {
   position: absolute;
-  left: 858px;
-  top: 150px;
+  left: 836px;
+  top: 178px;
+  max-width: 572px;
   font-family: var(--font-serif);
-  font-size: 104px;
+  font-size: 92px;
   font-weight: 900;
-  line-height: 0.86;
-  letter-spacing: -0.018em;
-  transform: scaleY(1.16);
+  line-height: 0.94;
+  letter-spacing: -0.02em;
+  transform: scaleY(1.1);
   transform-origin: 0 0;
   white-space: nowrap;
 }
@@ -937,9 +938,12 @@ body.mob .yk-boxback {
 
 body.mob .yk-headline {
   left: 18px;
-  top: 82px;
-  font-size: 40px;
-  line-height: 0.88;
+  top: 76px;
+  max-width: 354px;
+  font-size: 46px;
+  line-height: 0.94;
+  letter-spacing: -0.02em;
+  transform: scaleY(1.08);
 }
 
 body.mob .yk-list {
